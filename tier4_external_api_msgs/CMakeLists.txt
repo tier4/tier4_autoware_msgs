@@ -61,6 +61,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   msg/PlanningFactor.msg
   msg/PlanningFactorArray.msg
   msg/PlanningFactorControlPoint.msg
+  msg/PoseLaneCandidates.msg
   msg/RosbagCopyStatus.msg
   msg/RosbagLoggingMode.msg
   msg/RosbagRecordStatus.msg
