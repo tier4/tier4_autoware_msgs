@@ -31,6 +31,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   msg/FailureNotificationArray.msg
   msg/GpuStatus.msg
   msg/GpuUnitStatus.msg
+  msg/HazardAlert.msg
+  msg/HazardSector.msg
   msg/HazardStatus.msg
   msg/HazardStatusStamped.msg
   msg/HddDeviceStatus.msg
