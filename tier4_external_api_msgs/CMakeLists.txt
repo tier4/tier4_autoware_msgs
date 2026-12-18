@@ -69,6 +69,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   msg/Route.msg
   msg/RouteDistance.msg
   msg/RouteSection.msg
+  msg/RouteStartLaneCandidates.msg
   msg/Service.msg
   msg/Steering.msg
   msg/SwitchStatus.msg
